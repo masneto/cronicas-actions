@@ -2,6 +2,15 @@
 
 _Gerado automaticamente pelo workflow de segurança._
 
+## 2026-12-02
+
+- **Email Notification Action:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
+- **NPM Security Audit Action:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
+- **Preview Docs Action:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
+- **Validate Repo Action:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
+- **Dependency Security Audit Action:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
+- Pipeline: https://github.com/masneto/cronicas-actions/actions/runs/46793159714
+
 ## 2026-11-18
 
 - **Email Notification Action:** @typescript-eslint/eslint-plugin `?` → `disponivel` — _@typescript-eslint/type-utils_ (high, remanescente)
