@@ -2,6 +2,15 @@
 
 _Gerado automaticamente pelo workflow de segurança._
 
+## 2026-12-31
+
+- **Email Notification Action:** js-yaml `4.3.2` → `4.3.3` — _js-yaml: Uncontrolled Resource Consumption_ (high, corrigida)
+- **NPM Security Audit Action:** js-yaml `4.3.2` → `4.3.3` — _js-yaml: Uncontrolled Resource Consumption_ (high, corrigida)
+- **Preview Docs Action:** js-yaml `4.3.2` → `4.3.3` — _js-yaml: Uncontrolled Resource Consumption_ (high, corrigida)
+- **Validate Repo Action:** js-yaml `4.3.2` → `4.3.3` — _js-yaml: Uncontrolled Resource Consumption_ (high, corrigida)
+- **Dependency Security Audit Action:** js-yaml `4.3.2` → `4.3.3` — _js-yaml: Uncontrolled Resource Consumption_ (high, corrigida)
+- Pipeline: https://github.com/masneto/cronicas-actions/actions/runs/52883864428
+
 ## 2026-12-02
 
 - **Email Notification Action:** cross-spawn `7.0.6` → `7.1.2` — _cross-spawn: Command injection on Windows when spawning batch files_ (critical, corrigida)
